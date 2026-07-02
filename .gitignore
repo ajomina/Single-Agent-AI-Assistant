@@ -1,0 +1,14 @@
+venv310/
+
+__pycache__/
+*.pyc
+
+reports/
+vectorstore/
+
+.idea/
+.vscode/
+
+.env
+
+*.db
